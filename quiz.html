@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function checkQuiz() {
+            let score = 0;
+            if (document.getElementById("q1").checked) score++;
+            document.getElementById("result").innerHTML = "Score " + score;
+        }
+    </script>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Civic Education</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="constitution.html">Constitution</a></li>
+            <li><a href="rights.html">Rights</a></li>
+            <li><a href="duties.html">Duties</a></li>
+            <li><a href="importance.html">Importance</a></li>
+            <li><a href="leaders.html">Leaders</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h1>Quiz</h1>
+            <p>Constitution started?</p>
+            <input type="radio" id="q1">1950<br>
+            <button onclick="checkQuiz()">Submit</button>
+            <h2 id="result"></h2>
+        </div>
+    </div>
+
+    <!-- Image Gallery -->
+    <section class="gallery-section">
+        <h2>📸 Photo Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/constituent assembly.avif" alt="Constituent Assembly">
+                <p>Constituent Assembly</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/indian const..jpg" alt="Indian Constitution">
+                <p>Indian Constitution</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/ambedkar.jpg" alt="Dr. B.R. Ambedkar">
+                <p>Dr. B.R. Ambedkar</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/j.w. nehru.jpg" alt="Jawaharlal Nehru">
+                <p>Jawaharlal Nehru</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/rajendra prasad.jpg" alt="Dr. Rajendra Prasad">
+                <p>Dr. Rajendra Prasad</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/flag.svg" alt="Indian Flag">
+                <p>Indian Flag</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>© Civic Education</footer>
+</body>
+
+</html>
